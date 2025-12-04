@@ -35,7 +35,6 @@ namespace EMSWebApi.Controllers
         [Authorize(Roles = "User,Admin")]
         public async Task<IActionResult> CheckIn([FromBody] CheckInDto? dto)
         {
-            //var userId = UserHelper.GetCurrentUserId(User);
             var userId = UserHelper.GetCurrentUserId(User);
             if (string.IsNullOrEmpty(userId)) return Unauthorized();
 
